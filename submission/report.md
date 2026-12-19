@@ -1,6 +1,6 @@
 ---
 candidate_name: "Abhijeet Dewangan"
-github_repo: ""
+github_repo: "https://github.com/abxet/FIPL_assesment"
 llm_models: ["Groq openai/gpt-oss-20b"]                # provider, model and purpose, e.g. ["OpenAI gpt-x (solutions)"]. Use ["none"] if no LLM is used.
 embedding_model: "none"           # e.g. "bge-small-en". Use "none" if none is used.
 retrieval: "TF-IDF with cosine similarity, top 3, and 1.15 same-module boost"                 # one line, e.g. "BM25 + vector search, top 5"
