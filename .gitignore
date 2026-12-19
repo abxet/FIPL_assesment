@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+index/
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+
+data/ticket_index.pkl
+predictions.jsonl
